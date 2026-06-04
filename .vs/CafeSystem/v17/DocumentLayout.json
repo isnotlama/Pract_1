@@ -1,0 +1,124 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\source\\repos\\CafeSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{52108514-9A59-403B-9507-2B0FAB044732}|CafeSystem\\CafeSystem.csproj|c:\\users\\user\\source\\repos\\cafesystem\\cafesystem\\adminwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{52108514-9A59-403B-9507-2B0FAB044732}|CafeSystem\\CafeSystem.csproj|solutionrelative:cafesystem\\adminwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52108514-9A59-403B-9507-2B0FAB044732}|CafeSystem\\CafeSystem.csproj|c:\\users\\user\\source\\repos\\cafesystem\\cafesystem\\adminwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52108514-9A59-403B-9507-2B0FAB044732}|CafeSystem\\CafeSystem.csproj|solutionrelative:cafesystem\\adminwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52108514-9A59-403B-9507-2B0FAB044732}|CafeSystem\\CafeSystem.csproj|c:\\users\\user\\source\\repos\\cafesystem\\cafesystem\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52108514-9A59-403B-9507-2B0FAB044732}|CafeSystem\\CafeSystem.csproj|solutionrelative:cafesystem\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52108514-9A59-403B-9507-2B0FAB044732}|CafeSystem\\CafeSystem.csproj|c:\\users\\user\\source\\repos\\cafesystem\\cafesystem\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{52108514-9A59-403B-9507-2B0FAB044732}|CafeSystem\\CafeSystem.csproj|solutionrelative:cafesystem\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52108514-9A59-403B-9507-2B0FAB044732}|CafeSystem\\CafeSystem.csproj|c:\\users\\user\\source\\repos\\cafesystem\\cafesystem\\models.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52108514-9A59-403B-9507-2B0FAB044732}|CafeSystem\\CafeSystem.csproj|solutionrelative:cafesystem\\models.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52108514-9A59-403B-9507-2B0FAB044732}|CafeSystem\\CafeSystem.csproj|c:\\users\\user\\source\\repos\\cafesystem\\cafesystem\\database.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52108514-9A59-403B-9507-2B0FAB044732}|CafeSystem\\CafeSystem.csproj|solutionrelative:cafesystem\\database.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 255,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AdminWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\CafeSystem\\CafeSystem\\AdminWindow.xaml.cs",
+              "RelativeDocumentMoniker": "CafeSystem\\AdminWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\CafeSystem\\CafeSystem\\AdminWindow.xaml.cs",
+              "RelativeToolTip": "CafeSystem\\AdminWindow.xaml.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAmwCYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T20:17:07.039Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AdminWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\CafeSystem\\CafeSystem\\AdminWindow.xaml",
+              "RelativeDocumentMoniker": "CafeSystem\\AdminWindow.xaml",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\CafeSystem\\CafeSystem\\AdminWindow.xaml",
+              "RelativeToolTip": "CafeSystem\\AdminWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-02T20:16:57.359Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Database.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\CafeSystem\\CafeSystem\\Database.cs",
+              "RelativeDocumentMoniker": "CafeSystem\\Database.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\CafeSystem\\CafeSystem\\Database.cs",
+              "RelativeToolTip": "CafeSystem\\Database.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T20:12:25.758Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Models.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\CafeSystem\\CafeSystem\\Models.cs",
+              "RelativeDocumentMoniker": "CafeSystem\\Models.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\CafeSystem\\CafeSystem\\Models.cs",
+              "RelativeToolTip": "CafeSystem\\Models.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T20:11:11.73Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\CafeSystem\\CafeSystem\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "CafeSystem\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\CafeSystem\\CafeSystem\\MainWindow.xaml",
+              "RelativeToolTip": "CafeSystem\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-02T20:06:14.259Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\CafeSystem\\CafeSystem\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "CafeSystem\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\CafeSystem\\CafeSystem\\MainWindow.xaml.cs",
+              "RelativeToolTip": "CafeSystem\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAiwCwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T20:06:13.133Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
